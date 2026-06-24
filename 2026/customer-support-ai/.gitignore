@@ -1,0 +1,96 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Testing
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Type checking and linting
+.mypy_cache/
+.pyright/
+.ruff_cache/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+logs/
+
+# Application data
+data/raw/
+data/processed/
+artifacts/
+
+# Model files
+models/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Vector database / local databases
+*.db
+*.sqlite
+*.sqlite3
+chroma/
+qdrant_storage/
+
+# Cache
+.cache/
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+*~
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+
+# Python packaging
+.eggs/
+pip-wheel-metadata/
+
+# Test and coverage reports
+htmlcov/
+coverage.xml
+test-results/
+
+# Environment and local configuration
+.env.local
+
+# Local vector database persistence
+.faiss/
